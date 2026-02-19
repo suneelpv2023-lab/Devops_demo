@@ -11,6 +11,10 @@ def login(username, password):
         return True  # Authentication successful
     else:
         return False # Authentication failed
+def change_password(username, new_password):
+    # This "commits" the change to our dictionary
+    user_db[username] = new_password
+    print(f"--- Commit Successful: Password updated for {username} ---")
 
 def main():
     # Prompt the user for input
